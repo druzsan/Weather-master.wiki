@@ -16,7 +16,7 @@ Splash при запуске
 
 ![Первый запуск, главная страница](http://cs627820.vk.me/v627820250/37e2c/40vm1AiO6t4.jpg)
 
-Демонстрация меню toolbar и navigation drawer
+Демонстрация меню toolbar
 
 ![Демонстрация меню toolbar](http://cs627820.vk.me/v627820250/37e34/VaJpYJ-ckNA.jpg)
 
