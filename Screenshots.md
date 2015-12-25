@@ -20,9 +20,9 @@ Splash при запуске
 
 ![Демонстрация меню toolbar](http://cs627820.vk.me/v627820250/37e34/VaJpYJ-ckNA.jpg)
 
-Демонстрация navigation drawer
+Демонстрация navigation view
 
-![Демонстрация navigation drawer](http://cs627820.vk.me/v627820250/37e3c/mngAxX-OAis.jpg)
+![Демонстрация navigation view](http://cs627820.vk.me/v627820250/37e3c/mngAxX-OAis.jpg)
 
 Добавление нового города
 
